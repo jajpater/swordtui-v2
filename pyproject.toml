@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sword-tui"
+version = "0.1.0"
+description = "TUI-frontend voor SWORD/Diatheke met vi-achtige navigatie"
+authors = [{name = "You"}]
+requires-python = ">=3.10"
+dependencies = [
+  "prompt_toolkit>=3.0.47",
+]
+
+[project.scripts]
+sword-tui = "sword_tui.cli:main"

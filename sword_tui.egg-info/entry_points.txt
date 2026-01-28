@@ -1,0 +1,2 @@
+[console_scripts]
+sword-tui = sword_tui.cli:main
